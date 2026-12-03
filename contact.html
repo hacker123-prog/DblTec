@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Contact DBL Tech. Tell us what you need and we will reply within one working day.">
+  <meta name="theme-color" content="#0a0c10">
+  <title>Contact — DBL Tech</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <noscript>
+    <style>
+      .intro { display: none !important; }
+      .hub, .node-labels, .cursor, .cursor-glow, .cursor-light { display: none !important; }
+      [data-reveal] { opacity: 1 !important; transform: none !important; }
+    </style>
+  </noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+
+  <!-- Ambient background -->
+  <div class="backdrop" aria-hidden="true">
+    <div class="blob-layer" id="blobLayer">
+      <span class="blob blob-amber"></span>
+      <span class="blob blob-coral"></span>
+      <span class="blob blob-teal"></span>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav shell" aria-label="Primary">
+      <a class="logo" href="index.html" aria-label="DBL Tech — home">
+        <span class="logo-mark" aria-hidden="true"><span></span></span>
+        <span class="logo-word">DBL&nbsp;TECH</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="navLinks">
+        <span class="sr-only">Open menu</span>
+        <span class="menu-bars" aria-hidden="true"><span></span><span></span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="process.html">How we work</a>
+        <a href="why.html">Why DBL</a>
+        <a href="work.html">Work</a>
+        <a href="testimonials.html">Testimonials</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </div>
+
+      <a class="btn btn-primary btn-small nav-cta" href="contact.html" data-magnetic>Get a quote</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- 6. Contact -->
+    <section class="section contact" id="contact" style="padding-top:clamp(56px,9vw,120px)" aria-labelledby="contactTitle">
+      <div class="shell contact-grid">
+        <div class="contact-copy" data-reveal>
+          <p class="section-kicker"><span aria-hidden="true">07</span> Contact</p>
+          <h1 id="contactTitle" class="contact-h1">Tell us what's <span class="grad">giving you grief.</span></h1>
+          <p class="section-sub">A website that feels old. A network that drops. A team that needs training. Send a note and we'll come back with a clear next step.</p>
+
+          <div class="contact-details">
+            <a class="contact-email" href="mailto:hello@dbltech.example">hello@dbltech.example</a>
+            <p class="contact-meta">Replies within one working day.</p>
+            <div class="socials" aria-label="DBL Tech on social media">
+              <a href="#" data-placeholder aria-label="DBL Tech on LinkedIn">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9v10M5 5.5v.01M10 19v-6a3 3 0 0 1 6 0v6M10 9v10"/></svg>
+              </a>
+              <a href="#" data-placeholder aria-label="DBL Tech on X">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg>
+              </a>
+              <a href="#" data-placeholder aria-label="DBL Tech on Instagram">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.5"/><path d="M17 7h.01"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-card glass" data-reveal style="--d:120ms">
+          <form id="quoteForm" class="quote-form">
+            <div class="field-row">
+              <div class="field">
+                <label for="name">Your name</label>
+                <input id="name" name="name" type="text" autocomplete="name" placeholder="Sam Taylor" required>
+              </div>
+              <div class="field">
+                <label for="email">Email address</label>
+                <input id="email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="sam@company.com" required>
+              </div>
+            </div>
+
+            <fieldset class="field chips-field">
+              <legend>What do you need? <span>Choose any</span></legend>
+              <div class="chips" id="serviceChips"></div>
+              <p class="chip-status" id="chipStatus" aria-live="polite"></p>
+            </fieldset>
+
+            <div class="field">
+              <label for="message">A little about the project</label>
+              <textarea id="message" name="message" rows="4" placeholder="What's happening, and what would a good outcome look like?" required></textarea>
+            </div>
+
+            <button class="btn btn-primary btn-submit" type="submit" id="submitBtn">
+              <span>Send request</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5"/></svg>
+            </button>
+            <p class="form-note">Demo form — nothing is sent or stored.</p>
+          </form>
+
+          <div class="form-success" id="formSuccess" role="status" aria-live="polite" tabindex="-1" hidden>
+            <span class="success-check" aria-hidden="true">
+              <svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="23"/><path d="m15 27 8 8 14-16"/></svg>
+            </span>
+            <h3 id="successTitle">Message ready.</h3>
+            <p id="successText">Thanks! This is a demo, so nothing was sent. In the real world, we'd reply within one working day.</p>
+            <button class="btn btn-ghost" type="button" id="sendAnother">Send another message</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="logo" href="index.html" aria-label="DBL Tech — home">
+        <span class="logo-mark" aria-hidden="true"><span></span></span>
+        <span class="logo-word">DBL&nbsp;TECH</span>
+      </a>
+      <nav class="footer-links" aria-label="Footer"><a href="index.html">Home</a> <a href="about.html">About</a> <a href="services.html">Services</a> <a href="process.html">How we work</a> <a href="why.html">Why DBL</a> <a href="work.html">Work</a> <a href="testimonials.html">Testimonials</a> <a href="contact.html" aria-current="page">Contact</a></nav>
+      <p class="copyright">© <span id="year">2026</span> DBL Tech</p>
+      <a class="back-top" href="#main">Back to top <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5"/></svg></a>
+    </div>
+  </footer>
+
+  <!-- Custom cursor + cursor light -->
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <div class="cursor-light" id="cursorLight" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

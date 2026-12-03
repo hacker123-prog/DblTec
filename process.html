@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Listen, plan, build, support. DBL Tech works in four simple steps with fixed prices and no surprises.">
+  <meta name="theme-color" content="#0a0c10">
+  <title>How we work — DBL Tech</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <noscript>
+    <style>
+      .intro { display: none !important; }
+      .hub, .node-labels, .cursor, .cursor-glow, .cursor-light { display: none !important; }
+      [data-reveal] { opacity: 1 !important; transform: none !important; }
+    </style>
+  </noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+
+  <!-- Ambient background -->
+  <div class="backdrop" aria-hidden="true">
+    <div class="blob-layer" id="blobLayer">
+      <span class="blob blob-amber"></span>
+      <span class="blob blob-coral"></span>
+      <span class="blob blob-teal"></span>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav shell" aria-label="Primary">
+      <a class="logo" href="index.html" aria-label="DBL Tech — home">
+        <span class="logo-mark" aria-hidden="true"><span></span></span>
+        <span class="logo-word">DBL&nbsp;TECH</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="navLinks">
+        <span class="sr-only">Open menu</span>
+        <span class="menu-bars" aria-hidden="true"><span></span><span></span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="process.html" aria-current="page">How we work</a>
+        <a href="why.html">Why DBL</a>
+        <a href="work.html">Work</a>
+        <a href="testimonials.html">Testimonials</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <a class="btn btn-primary btn-small nav-cta" href="contact.html" data-magnetic>Get a quote</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-hero" id="top" aria-labelledby="pageTitle">
+      <div class="shell">
+        <header class="section-head" data-reveal style="margin-bottom:0;max-width:none">
+          <p class="section-kicker"><span aria-hidden="true">03</span> How we work</p>
+          <h1 id="pageTitle">Simple process. <span class="grad">No surprises.</span></h1>
+          <p class="section-sub">Four steps from first hello to long-term support. You will always know what happens next.</p>
+        </header>
+      </div>
+    </section>
+
+    <section class="section page-body" aria-label="Our process">
+      <div class="shell">
+        <div class="steps" data-reveal>
+          <span class="flow-line" aria-hidden="true"></span>
+          <article class="step">
+            <span class="step-dot" aria-hidden="true">01</span>
+            <h3>Listen</h3>
+            <p>A relaxed call to understand your business, your people and what is actually getting in the way.</p>
+          </article>
+          <article class="step">
+            <span class="step-dot" aria-hidden="true">02</span>
+            <h3>Plan</h3>
+            <p>A clear, plain-English plan with scope, timeline and a fixed price. No jargon, no surprises later.</p>
+          </article>
+          <article class="step">
+            <span class="step-dot" aria-hidden="true">03</span>
+            <h3>Build</h3>
+            <p>We build in short rounds, show you progress often and fix the small things before launch.</p>
+          </article>
+          <article class="step">
+            <span class="step-dot" aria-hidden="true">04</span>
+            <h3>Support</h3>
+            <p>After launch we stay close — updates, backups, training and a real person on the phone.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0" aria-labelledby="faqTitle">
+      <div class="shell">
+        <header class="section-head" data-reveal>
+          <h2 id="faqTitle" style="font-size:clamp(1.9rem,3.4vw,2.8rem)">Questions we <span class="grad">hear a lot.</span></h2>
+        </header>
+        <div class="faq">
+          <details class="glass" data-reveal style="--d:0ms"><summary>How long does a project take?</summary><p>A typical website takes four to eight weeks. Smaller jobs such as support setups or training can start within days. You get a timeline in the plan.</p></details>
+          <details class="glass" data-reveal style="--d:60ms"><summary>Do I get a fixed price?</summary><p>Yes. After the first call you get a clear scope and a fixed price. If the scope changes, we tell you before we do anything extra.</p></details>
+          <details class="glass" data-reveal style="--d:120ms"><summary>What happens after launch?</summary><p>We stay close. Updates, backups, security checks and training are available, and you have a real person to call.</p></details>
+          <details class="glass" data-reveal style="--d:180ms"><summary>Do I need to know the technical side?</summary><p>No. We explain everything in plain English and hand over simple notes you can keep.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta-section">
+      <div class="shell">
+        <div class="cta-band glass" data-reveal>
+          <h2>Ready to get <span class="grad">sorted?</span></h2>
+          <a class="btn btn-primary" href="contact.html" data-magnetic>Get a free consultation</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="logo" href="index.html" aria-label="DBL Tech — home">
+        <span class="logo-mark" aria-hidden="true"><span></span></span>
+        <span class="logo-word">DBL&nbsp;TECH</span>
+      </a>
+      <nav class="footer-links" aria-label="Footer"><a href="index.html">Home</a> <a href="about.html">About</a> <a href="services.html">Services</a> <a href="process.html" aria-current="page">How we work</a> <a href="why.html">Why DBL</a> <a href="work.html">Work</a> <a href="testimonials.html">Testimonials</a> <a href="contact.html">Contact</a></nav>
+      <p class="copyright">© <span id="year">2026</span> DBL Tech</p>
+      <a class="back-top" href="#main">Back to top <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5"/></svg></a>
+    </div>
+  </footer>
+
+  <!-- Custom cursor + cursor light -->
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <div class="cursor-light" id="cursorLight" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
